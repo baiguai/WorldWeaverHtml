@@ -1,5 +1,5 @@
 {room, key=club_malloc_storage, name=Storage
-    {attrib, output=false, tags=tested }
+    {attrib, output=true, tags=tested }
     {attrib, tags=navigation
         output={@
 South: exit the storage room
@@ -74,12 +74,13 @@ You exit the storage room.
 
     {dev_note, tags=Testing, active=true
         output={@
-[ ] : Room
-[ ] : Look
-[ ] : Story
->   [ ] : Wires
+[x] : Room
+[x] : Look
+[x] : Story
+>   [x] : Wires
+>       [x] : Secret Storage
 
-[ ] : Navigation
+[x] : Navigation
         }
     }
 }
