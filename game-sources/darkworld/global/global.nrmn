@@ -5,6 +5,15 @@
     {input, syntax=^(inventory|inv)$
         {act, logic=[player]((inventory)), tags=!_list|!_bullet, output=Inventory: }
     }
+    {input, syntax=(objective)
+        {message
+            output={@
+
+Your objective is: <<[player]((objective))>>
+
+            }
+        }
+    }
 
     {input, syntax=(arm .*)
         {set, tags=!_arm }

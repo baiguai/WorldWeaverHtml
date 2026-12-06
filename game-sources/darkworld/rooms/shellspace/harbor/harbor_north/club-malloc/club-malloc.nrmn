@@ -2,6 +2,7 @@
     {attrib, output=false, tags=tested }
     {attrib, tags=navigation
         output={@
+North West: storage
 West: exit the club
 North East: stair case
 East: enter the dance floor
@@ -43,6 +44,8 @@ full body black vinyl outfit.
 In the north east corner of the room you see a staircase ascending to a
 second floor.
 
+Northwest of where you are is a small door marked 'storage'.
+
 There are three bartenders working the long winding bar that is set along
 the south wall of the club.
 
@@ -61,6 +64,11 @@ the south wall of the club.
     {inject, logic=/look.inj }
 
     {inject, logic=./objects/crowd.inj }
+    {inject, logic=./objects/bar.inj }
+    {inject, logic=./objects/bartender.inj }
+    {inject, logic=./objects/dj.inj }
+    {inject, logic=./objects/music.inj }
+    {inject, logic=./objects/stairs.inj }
 
 
     
@@ -84,6 +92,16 @@ You go upstairs.
         }
     }
 
+    {input, syntax=[tplt_syntax]((go_north_west))
+        {move, logic=club_malloc_storage, tags=[player]
+            output={@
+
+You step into the storage room...
+
+            }
+        }
+    }
+
     
     
     {dev_note, tags=Testing, active=true
@@ -99,6 +117,10 @@ You go upstairs.
 >   [ ] : bar
 
 [ ] : Navigation
+>   [x] : storage
+>   [ ] : staircase
+>   [ ] : dance floor
+>   [ ] : bar 
         }
     }
 }

@@ -21,6 +21,7 @@ Interactive Fiction follows some common conventions. The commands below are some
 
 #[#ffff00]**stats**# : View your player's stats.
 #[#ffff00]**inv**# : View your current inventory.
+#[#ffff00]**objective**# : View your current objective.
 #[#ffff00]**l or look**# : To look around.
 #[#ffff00]**story**# : To replays the room's BRIEF description.
 #[#ffff00]**?hint**# : To display possible hints.
