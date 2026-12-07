@@ -304,6 +304,7 @@
                 const startTag = "!_start";
                 const armTag = "!_arm";
                 const armedTag = "!_armed";
+                const objTag = "!_objective";
                 const lifeTag = "!_life";
                 const hitScoreTag = "!_hitscore";
                 const damageTag = "!_damage";
@@ -341,6 +342,11 @@
             };
             const userInput = {
                 "Input": ""
+            };
+            const objectiveItm = {
+                "Objective": "",
+                "StartRoom": "",
+                "EndRoom": ""
             };
 
         // Global Vars
@@ -1126,6 +1132,21 @@
                     return null;
                 }
                 let parentElem = database.find(item => item.ElementKey === currentElement.ParentKey) ?? null;
+                return parentElem;
+            }
+            function getRoom(currentElement)
+            {
+                if (currentElement.ParentKey === null)
+                {
+                    return null;
+                }
+                let parentElem = database.find(item => item.ElementKey === currentElement.ParentKey) ?? null;
+
+                if (parentElem.ElementType != "room")
+                {
+                    return getRoom(parentElem);
+                }
+
                 return parentElem;
             }
             function getChildrenByTag(parentElement, tag)
@@ -2256,6 +2277,11 @@
                     gameOutput.MatchMade = true;
                     return;
 
+                case command.startsWith("_objective") && adminMode:
+                    doAdminObjectiveReport();
+                    gameOutput.MatchMade = true;
+                    return;
+
                 case command.startsWith("_game") && adminMode:
                     doAdminGameDesc();
                     gameOutput.MatchMade = true;
@@ -2469,6 +2495,68 @@
                 gameOutput.Output += describeChildren(global, "");
             }
         }
+        function doAdminObjectiveReport() {
+            const isObjectiveTarget = target =>
+                target !== null && target !== undefined &&
+                (tagsContain(target.Tags, objTag));
+
+            const updatesObjective = setElem => {
+                if (setElem.ElementType !== "set" || !setElem.Logic) {
+                    return false;
+                }
+                if (tagsContain(setElem.Tags, objTag)) {
+                    return true;
+                }
+                const targets = getTargets(setElem, setElem.Logic) ?? [];
+                return targets.some(isObjectiveTarget);
+            };
+
+            const objectiveElems = getElementsByType("set").filter(updatesObjective);
+            const objctvs = [];
+            let current = null;
+
+            for (const setElem of objectiveElems) {
+                const room = getRoom(setElem);
+                const text = (setElem.Output ?? "").trim();
+                const isComplete = setElem.Output.includes("[complete]") && setElem.Output.includes(current.Objective);
+
+                if (isComplete) {
+                    if (current !== null && !current.EndRoom) {
+                        current.EndRoom = room;
+                    }
+                    current = null;
+                    continue;
+                }
+
+                if (current !== null && !current.EndRoom) {
+                    current.EndRoom = room;
+                }
+
+                current = {
+                    ...objectiveItm,
+                    Objective: text,
+                    StartRoom: room
+                };
+                objctvs.push(current);
+            }
+
+            if (objctvs.length === 0) {
+                gameOutput.Output = "No objectives found.";
+                return;
+            }
+
+            let report = "";
+            for (const obj of objctvs) {
+                const startRoom = obj.StartRoom?.Name || obj.StartRoom?.ElementKey || "unknown";
+                const endRoom = obj.EndRoom?.Name || obj.EndRoom?.ElementKey || "unknown";
+
+                report += `Objective: ${obj.Objective}${br}`;
+                report += `  StartRoom: ${startRoom}${br}`;
+                report += `  EndRoom: ${endRoom}${br}${br}`;
+            }
+
+            gameOutput.Output = report;
+        }
         function doAdminObjectDesc(objId) {
             const obj = getElementByKey(objId);
             gameOutput.Output = describeChildren(obj, "");
@@ -2496,7 +2584,6 @@
 
             return description;
         }
-
         function showTestResults() {
             const brt = "<br />";
             output.innerHTML = `<strong>Test Results:</strong>${brt}${brt}`;
@@ -2505,7 +2592,6 @@
             }
             testResults.length = 0;
         }
-
         function doAdminPlayTest() {
             const brt = "<br />";
             const rooms = database.filter(item => item.ElementType === "room");
