@@ -25,6 +25,7 @@ Against the west wall is your desk
 
 **(Hint: You can look around using: #[#ffff00]l#)**
 **(Hint: You can examine things using: #[#ffff00]x item#)**
+**(Hint: To interact with people, examine them - for example: #[#ffff00]x warrior#)**
             }
         }
     }
@@ -55,7 +56,7 @@ Your dad calls you.
             }
         }
        {set, output=true, logic=[room]((dadcalled)) }
-       {set, output=Arm the house alarm, logic=[player]((objective)) }
+       {set, output=Arm the house alarm, logic=[player]((!_objective)) }
     }
 
 
@@ -85,8 +86,29 @@ You exit your bedroom.
     }
 
 
+    {dev_note, tags=Objectives, active=true
+        output={@
 
-    {dev_note, tags=Testing, active=true
+Arm the House Alarm
+^^ Room: Your Bedroom
+    If you 'look' in your room - you will be given this objective.
+
+Jack into Shellspace
+^^ Room: Hallway
+    Once you've set the alarm - you will be given this objective.
+
+Find Clarenze
+^^ Room: Harbor
+    When talking to Itera - if you agree to - you are given this objective.
+    Clarenze should be in the basement of the Seidyne building.
+
+        }
+    }
+
+
+
+
+    {dev_note, tags=Testing, active=false
         output={@
 [X] : Room
 [X] : Look

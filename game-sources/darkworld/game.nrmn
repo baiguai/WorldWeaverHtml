@@ -97,3 +97,25 @@ It is night time.
         }
     }
 }
+
+
+
+
+{dev_note, tags=Objectives, active=true
+    output={@
+
+Arm the House Alarm
+    Room: Your Bedroom
+    If you 'look' in your room - you will be given this objective.
+
+Jack into Shellspace
+    Room: Hallway
+    Once you've set the alarm - you will be given this objective.
+
+Find Clarenze
+    Room: Harbor
+    When talking to Itera - if you agree to - you are given this objective.
+    Clarenze should be in the basement of the Seidyne building.
+
+    }
+}

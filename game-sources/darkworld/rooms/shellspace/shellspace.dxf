@@ -23,17 +23,17 @@ $INSBASE
   9
 $EXTMIN
  10
--191000
+-149000
  20
--19000
+-17000
  30
 0
   9
 $EXTMAX
  10
-27000
+-141000
  20
-58000
+9394.092189204497
  30
 0
   9
@@ -1115,9 +1115,9 @@ AcDbViewportTableRecord
  21
 1
  12
--68451.16953427257
+-67086.74329553464
  22
--5639.210314132193
+-5176.533369164177
  13
 0
  23
@@ -1143,7 +1143,7 @@ AcDbViewportTableRecord
  37
 0
  40
-6632.759469187429
+8574.625826222869
  41
 2.496296296296296
  42
@@ -2235,7 +2235,7 @@ AcDbLayerTableRecord
   2
 0
  70
-    0
+    1
  62
     7
   6
@@ -2257,7 +2257,7 @@ AcDbLayerTableRecord
   2
 floor 02
  70
-    5
+    0
  62
     3
   6
@@ -5283,6 +5283,162 @@ AcDbLine
  21
 -12600
   0
+TEXT
+  5
+9A
+100
+AcDbEntity
+  8
+floor 02
+  6
+ByLayer
+ 62
+  256
+370
+   -1
+100
+AcDbText
+ 10
+-145768.6362517492
+ 20
+9294.092189204497
+ 30
+0
+ 40
+100
+  1
+Ven Street
+ 50
+0
+ 41
+1
+ 51
+0
+  7
+standard
+ 71
+    0
+210
+0
+220
+0
+230
+1
+100
+AcDbText
+  0
+TEXT
+  5
+9B
+100
+AcDbEntity
+  8
+0
+  6
+ByLayer
+ 62
+  256
+370
+   -1
+100
+AcDbText
+ 10
+-145563.9771947783
+ 20
+9188.611379210768
+ 30
+0
+ 40
+100
+  1
+Ven Street
+ 50
+0
+ 41
+1
+ 51
+0
+  7
+standard
+ 71
+    0
+210
+0
+220
+0
+230
+1
+100
+AcDbText
+  0
+CIRCLE
+  5
+9C
+100
+AcDbEntity
+  8
+floor 02
+  6
+ByLayer
+ 62
+  256
+370
+   -1
+100
+AcDbCircle
+ 10
+-142100
+ 20
+-13400
+ 40
+95.01165831582195
+  0
+MTEXT
+  5
+9D
+100
+AcDbEntity
+  8
+floor 02
+  6
+ByLayer
+ 62
+  256
+370
+   -1
+100
+AcDbMText
+ 10
+-142384.5930124852
+ 20
+-13564.67030447324
+ 30
+0
+ 40
+25
+ 41
+752.1023819345846
+ 71
+    1
+ 72
+    1
+  1
+There's a guy who knows Itera.\PIF the player's objective is Find Clarenze -\Phe'll give the player an ObjScan.
+  7
+standard
+210
+0
+220
+0
+230
+1
+ 50
+0
+ 73
+    2
+ 44
+1
+  0
 ENDSEC
   0
 SECTION
@@ -5315,7 +5471,7 @@ AcDbDictionary
   0
 PLOTSETTINGS
   5
-9A
+9E
 100
 AcDbPlotSettings
   6
