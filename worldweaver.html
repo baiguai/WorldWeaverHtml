@@ -2512,47 +2512,27 @@
             };
 
             const objectiveElems = getElementsByType("set").filter(updatesObjective);
-            const objctvs = [];
-            let current = null;
+            const objs = objectiveElems
+                .map(setElem => {
+                    const out = (setElem.Output ?? "").trim();
+                    if (!out) return null;
+                    const room = getRoom(setElem);
+                    return { Objective: out, Room: room };
+                })
+                .filter(Boolean);
 
-            for (const setElem of objectiveElems) {
-                const room = getRoom(setElem);
-                const text = (setElem.Output ?? "").trim();
-                const isComplete = setElem.Output.includes("[complete]") && setElem.Output.includes(current.Objective);
-
-                if (isComplete) {
-                    if (current !== null && !current.EndRoom) {
-                        current.EndRoom = room;
-                    }
-                    current = null;
-                    continue;
-                }
-
-                if (current !== null && !current.EndRoom) {
-                    current.EndRoom = room;
-                }
-
-                current = {
-                    ...objectiveItm,
-                    Objective: text,
-                    StartRoom: room
-                };
-                objctvs.push(current);
-            }
-
-            if (objctvs.length === 0) {
+            if (objs.length === 0) {
                 gameOutput.Output = "No objectives found.";
                 return;
             }
 
             let report = "";
-            for (const obj of objctvs) {
-                const startRoom = obj.StartRoom?.Name || obj.StartRoom?.ElementKey || "unknown";
-                const endRoom = obj.EndRoom?.Name || obj.EndRoom?.ElementKey || "unknown";
-
+            for (const obj of objs) {
+                const startRoom = obj.Room
+                    ? `${obj.Room.Name || obj.Room.ElementKey || "unknown"} (${obj.Room.ElementKey || "unknown"})`
+                    : "unknown";
                 report += `Objective: ${obj.Objective}${br}`;
-                report += `  StartRoom: ${startRoom}${br}`;
-                report += `  EndRoom: ${endRoom}${br}${br}`;
+                report += `  StartRoom: ${startRoom}${br}${br}`;
             }
 
             gameOutput.Output = report;
