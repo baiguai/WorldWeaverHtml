@@ -1,0 +1,82 @@
+{room, key=club_malloc_upst, name=Club Malloc Upstairs
+    {attrib, output=false, tags=tested }
+    {attrib, tags=navigation
+        output={@
+Down: go downstairs
+West: cross hall
+        }
+    }
+
+    {enter_message
+        {act, logic=story, tags=!_type|room }
+    }
+
+    {story
+        {message
+            output={@
+
+You are in the east end of a long narrow hall.
+There is a tall man standing at the end of it.
+
+            }
+        }
+    }
+
+    {look
+        {message
+            output={@
+
+You are in the east end of a long narrow hall.
+There are no doors or other details.
+At the end of the hall there is a tall man standing with his arms folded
+over his chest. His head is bald and dozens of wires protrude from his skull
+and attach to various parts of his body.
+
+            }
+        }
+
+        {logic, name=Club Malloc Upstairs tested, tags=!_test
+            logic={@
+                ?[self]((tested)) = 'true'
+            }
+        }
+    }
+
+
+
+    {input, syntax=[tplt_syntax]((go_west))
+        {move, logic=club_malloc_upst_w, tags=[player]
+            output={@
+
+You cross the hall.
+
+            }
+        }
+    }
+
+    {input, syntax=[tplt_syntax]((go_down))
+        {move, logic=club_malloc, tags=[player]
+            output={@
+
+You descend the stairs.
+
+            }
+        }
+    }
+
+
+
+    {inject, logic=/nav.inj }
+    {inject, logic=/look.inj }
+    
+    
+    {dev_note, tags=Testing, active=true
+        output={@
+[ ] : Room
+[ ] : Look
+[ ] : Story
+
+[ ] : Navigation
+        }
+    }
+}
