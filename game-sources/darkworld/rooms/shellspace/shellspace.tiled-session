@@ -3,7 +3,7 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "shellspace.tmx",
+    "activeFile": "/home/baiguai/documents/development/dnd/campaigns/the_bowl/maps/the_bowl.tmx",
     "expandedProjectPaths": [
     ],
     "file.lastUsedOpenFilter": "Tiled map files (*.tmx *.xml)",
@@ -543,7 +543,7 @@
             "selectedLayer": 7,
             "viewCenter": {
                 "x": -44,
-                "y": 315.5
+                "y": 795.5
             }
         },
         "/home/baiguai/documents/development/dnd/campaigns/the_bowl/maps/the_bowl.tmx#main": {
@@ -646,8 +646,8 @@
             "scale": 0.5,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": -600,
-                "y": -563
+                "x": 512,
+                "y": -257
             }
         },
         "shellspace.tmx#Main": {
@@ -668,8 +668,8 @@
     "project": "shellspace.tiled-project",
     "property.type": "file",
     "recentFiles": [
-        "/home/baiguai/documents/development/dnd/campaigns/the_bowl/maps/the_bowl.tmx",
         "shellspace.tmx",
+        "/home/baiguai/documents/development/dnd/campaigns/the_bowl/maps/the_bowl.tmx",
         "harbor/harbor_north/club-malloc/club_malloc.tmx",
         "harbor/harbor_north/club-malloc/storage/secret_storage/secret_storage.tmx",
         "/home/baiguai/documents/development/dnd/campaigns/the_bowl/maps/library/library.tmx",
