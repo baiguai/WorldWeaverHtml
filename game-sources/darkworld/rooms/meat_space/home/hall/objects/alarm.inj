@@ -50,7 +50,7 @@ The alarm is currently armed.
 
 {input, syntax=[tplt_syntax]((pwd_alarm))
     {set, logic=[game]((alarm_set)), output=true }
-    {set, output=Jack into Shellspace, logic=[player]((objective)) }
+    {set, output=Jack into Shellspace, logic=[player]((!_objective)) }
     {message
         output={@
 

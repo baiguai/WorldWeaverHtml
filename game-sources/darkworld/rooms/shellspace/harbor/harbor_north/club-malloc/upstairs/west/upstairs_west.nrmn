@@ -1,8 +1,8 @@
-{room, key=club_malloc_upst, name=Club Malloc Upstairs
+{room, key=club_malloc_upst_w, name=Club Malloc Upstairs
     {attrib, output=false, tags=tested }
     {attrib, tags=navigation
         output={@
-...
+East: cross hall
         }
     }
 
@@ -14,7 +14,7 @@
         {message
             output={@
 
-...
+You are in the west end of the hall.
 
             }
         }
@@ -24,12 +24,12 @@
         {message
             output={@
 
-...
+You are in the west end of the hall.
 
             }
         }
 
-        {logic, name=Club Malloc Upstairs tested, tags=!_test
+        {logic, name=YOURNAME tested, tags=!_test
             logic={@
                 ?[self]((tested)) = 'true'
             }
@@ -39,15 +39,28 @@
 
     {inject, logic=/nav.inj }
     {inject, logic=/look.inj }
-    
-    
-    {dev_note, tags=Testing, active=true
-        output={@
-[ ] : Room
-[ ] : Look
-[ ] : Story
 
-[ ] : Navigation
+
+
+    {input, syntax=[tplt_syntax]((go_east))
+        {move, logic=club_malloc_upst, tags=[player]
+            output={@
+
+You cross the hall.
+
+            }
+        }
+    }
+
+
+
+    {dev_note, tags=testing, active=true
+        output={@
+[ ] : room
+[ ] : look
+[ ] : story
+
+[ ] : navigation
         }
     }
 }

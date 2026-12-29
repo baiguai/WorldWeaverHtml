@@ -78,19 +78,6 @@ You walk west, along the harbor.
         }
     }
 
-    {input, syntax=[tplt_syntax]((yes))
-        {act, logic=agree, tags=!_type|room }
-        {set, logic=[player]((objective)), output=Find Clarenze }
-        {logic
-            logic={@
-                ?[itera]((topic)) = 'agree'
-            }
-        }
-    }
-
-    {input, syntax=[tplt_syntax]((no))
-        {act, logic=refuse, tags=!_type|room }
-    }
 
     
     

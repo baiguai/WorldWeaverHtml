@@ -31,7 +31,7 @@ There is a USB stick inside it.
     }
 
     {input, syntax=[tplt_syntax]((plug_in_usb))
-        {set, logic=[player]((objective)), output= }
+        {set, logic=[player]((!_objective)), output= }
         {move, logic=hrbr_port, tags=[player]
             output={@
 
