@@ -7,7 +7,7 @@
     {attrib, output=#00ff00, tags=!_ui_foreground }
     {attrib, output=false, tags=dadcalled }
     {attrib, tags=!_error
-        output={@
+        output={
 I don't understand.
         }
     }
@@ -16,13 +16,13 @@ I don't understand.
 
 
     {message, tags=!_die
-        output={@
+        output={
 You have died.
         }
     }
 
     {message, tags=!_start
-        output={@
+        output={
 ▄     ▌ ▖  ▖    ▜  ▌
 ▌▌▀▌▛▘▙▘▌▞▖▌▛▌▛▘▐ ▛▌
 ▙▘█▌▌ ▛▖▛ ▝▌▙▌▌ ▐▖▙▌
@@ -49,7 +49,7 @@ An envelope from Perihelion.
 
     {dadcall
         {message
-            output={@
+            output={
 
 Your dad calls you!!
 
@@ -66,7 +66,7 @@ Your dad calls you!!
     {attrib, output=0, tags=currentminute|!_isminutes }
     {time
         {message
-            output={@
+            output={
                 Current Time:
                 <<[game]((currenthour))>>:<<[game]((currentminute))>>
             }
@@ -77,7 +77,7 @@ Your dad calls you!!
     {attrib, output=0, tags=totaldays }
     {days
         {message
-            output={@
+            output={
                 Days in Shellspace:
                 <<[game]((totaldays))>>
             }
@@ -87,7 +87,7 @@ Your dad calls you!!
     {attrib, output=true, tags=isday }
     {day
         {message
-            output={@
+            output={
                 <?[game]((isday)) = 'true'?>
 It is day time.
                 <else>
@@ -102,7 +102,7 @@ It is night time.
 
 
 {dev_note, tags=Objectives, active=true
-    output={@
+    output={
 
 Arm the House Alarm
     Room: Your Bedroom

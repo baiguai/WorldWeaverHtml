@@ -1,7 +1,7 @@
 {room, key=club_malloc, name=Club Malloc
     {attrib, output=false, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 North West: storage
 West: exit the club
 North East: stair case
@@ -16,7 +16,7 @@ South: sit at the bar
 
     {story
         {message
-            output={@
+            output={
 
 There is a small storage room in the northwest corner of the club.
 Along the south wall is a vast bar with three bartenders working it.
@@ -28,7 +28,7 @@ In the east end of the dance floor is a tall DJ setup.
 
     {look
         {message
-            output={@
+            output={
 
 The club is packed with people dancing, drinking and talking. They are dressed
 in the cutting edge of Shellspace cybernetic fashion. Various limbs and aspects
@@ -53,7 +53,7 @@ the south wall of the club.
         }
 
         {logic, name=Club Malloc tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -74,7 +74,7 @@ the south wall of the club.
     
     {input, syntax=[tplt_syntax]((go_west))
         {move, logic=hrbr_north, tags=[player]
-            output={@
+            output={
 
 You exit the club.
 
@@ -84,7 +84,7 @@ You exit the club.
 
     {input, syntax=[tplt_syntax]((go_north_east))
         {move, logic=club_malloc_upst, tags=[player]
-            output={@
+            output={
 
 You go upstairs.
 
@@ -94,7 +94,7 @@ You go upstairs.
 
     {input, syntax=[tplt_syntax]((go_north_west))
         {move, logic=club_malloc_storage, tags=[player]
-            output={@
+            output={
 
 You step into the storage room...
 
@@ -105,7 +105,7 @@ You step into the storage room...
     
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [ ] : Room
 [ ] : Look
 [ ] : Story

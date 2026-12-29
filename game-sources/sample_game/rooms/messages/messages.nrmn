@@ -2,7 +2,7 @@
     {attrib, tags=oth_idx, output=1 }
 
     {enter_message
-        output={@
+        output={
 Welcome to the message testing room.
 To test the various message repeat options simply enter:
 
@@ -17,7 +17,7 @@ repeatedly.
 
     {look
         {message
-            output={@
+            output={
 You look around...
             }
         }
@@ -31,7 +31,7 @@ You look around...
 
 
     {dev_note, tags=Testing
-        output={@
+        output={
 This is a Dev Note. It should only show if you are in admin mode.
 If you want to leave it in your messages.nrmn file, but don't want it to show,
 add an active=false attribute.
@@ -41,7 +41,7 @@ Inactive Dev Notes WILL show if you use the _devnotes command however.
     }
 
     {dev_note, tags=Testing, active=false
-        output={@
+        output={
 This is an inactive Dev Note. It will only show when you are listing your Dev Notes using: _devnotes [Search Criteria]
         }
     }

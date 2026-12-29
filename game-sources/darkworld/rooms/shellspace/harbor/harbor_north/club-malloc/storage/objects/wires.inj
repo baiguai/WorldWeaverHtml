@@ -2,7 +2,7 @@
 
 {x_wires
     {message
-        output={@
+        output={
 
 You look closer at the wires. You just can't seem to work out what they are
 connected to.
@@ -40,7 +40,7 @@ been wedged into an opening in the wall.
 
 {input, syntax=[tplt_syntax]((go_north))
     {move, logic=malloc_secret_storage, tags=[player]
-        output={@
+        output={
 
 You remove the panel and crawl into the small opening in the north wall.
 
@@ -48,10 +48,10 @@ You remove the panel and crawl into the small opening in the north wall.
     }
 
     {logic
-        logic={@
+        logic={
             ?[room]((panel_found)) = 'true'
         }
-        output={@
+        output={
 
 The north wall is just panels and wires.
 

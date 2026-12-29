@@ -1,6 +1,6 @@
 {x_stairs
     {message
-        output={@
+        output={
 
 You examine the stairs...
 

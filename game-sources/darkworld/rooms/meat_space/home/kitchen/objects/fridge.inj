@@ -1,6 +1,6 @@
 {x_fridge
     {message
-        output={@
+        output={
 
 You open the fridge and look inside.
 Strangely it is COMPLETELY empty.
@@ -11,7 +11,7 @@ Strangely it is COMPLETELY empty.
 
 {x_on_fridge
     {message
-        output={@
+        output={
 
 You don't see anything on top of the fridge.
 
@@ -21,7 +21,7 @@ You don't see anything on top of the fridge.
 
 {x_behind_fridge
     {message
-        output={@
+        output={
 
 Besides dust there isn't anything behind the refrigerator.
 
@@ -31,7 +31,7 @@ Besides dust there isn't anything behind the refrigerator.
 
 {x_under_fridge
     {message
-        output={@
+        output={
 
 There isn't anything under the fridge.
 

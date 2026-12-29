@@ -1,7 +1,7 @@
 {room, key=hrbr_port, name=Harbor Port
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 East: city streets
         }
     }
@@ -12,7 +12,7 @@ East: city streets
 
     {story
         {message
-            output={@
+            output={
 
 You are in a hub where people from all over the world jack into
 Shellspace. - The Harbor Port.
@@ -29,7 +29,7 @@ In the east is a wide passage out into the city.
 
     {look
         {message
-            output={@
+            output={
 
 You are in a hub where people from all over the world jack into
 Shellspace. - The Harbor Port.
@@ -53,7 +53,7 @@ In the east is a wide passage out into the city.
         }
 
         {logic, name=Harbor Port tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -61,7 +61,7 @@ In the east is a wide passage out into the city.
 
     {test_exploit
         {message
-            output={@
+            output={
 
 Testing the exploit.
 
@@ -69,7 +69,7 @@ Testing the exploit.
         }
 
         {logic, name=Invisibility exploit in Inventory, tags=!_test
-            logic={@
+            logic={
                 ?[explt_invisibility]parent = [player]
             }
         }
@@ -88,7 +88,7 @@ Testing the exploit.
 
     {input, syntax=[tplt_syntax]((go_east))
         {move, logic=hrbr_streets, tags=[player]
-            output={@
+            output={
 
 You exit the Harbor Port and step out into the streets.
 
@@ -103,7 +103,7 @@ You exit the Harbor Port and step out into the streets.
     
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [x] : Room
 [x] : Look
 [x] : Story

@@ -1,7 +1,7 @@
 {room, key=meat_master_bedroom, name=Master Bedroom
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 North: hallway
 South: closet
 West: bathroom
@@ -14,7 +14,7 @@ West: bathroom
 
     {story
         {message
-            output={@
+            output={
 
 You have never really been inside your parents' bedroom. If feels really
 weird.
@@ -32,7 +32,7 @@ There is a narrow door in the west wall.
 
     {look
         {message
-            output={@
+            output={
 
 A large bed sits against the east wall.
 
@@ -49,7 +49,7 @@ you imagine leads to the bathroom.
         }
 
         {logic, name=Master tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -71,7 +71,7 @@ you imagine leads to the bathroom.
 
     {input, syntax=[tplt_syntax]((go_north))
         {move, logic=meat_hallway, tags=[player]
-            output={@
+            output={
 
 You return to the hallway.
 
@@ -81,7 +81,7 @@ You return to the hallway.
 
     {input, syntax=[tplt_syntax]((go_south))
         {move, logic=meat_master_closet, tags=[player]
-            output={@
+            output={
 
 You step into the closet...
 
@@ -91,7 +91,7 @@ You step into the closet...
 
     {input, syntax=[tplt_syntax]((go_west))
         {move, logic=meat_master_bathroom, tags=[player]
-            output={@
+            output={
 
 You step into the bathroom...
 
@@ -103,7 +103,7 @@ You step into the bathroom...
 
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

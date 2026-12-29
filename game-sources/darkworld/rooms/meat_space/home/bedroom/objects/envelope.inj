@@ -1,7 +1,7 @@
 {object, key=mt_envelope, name=Envelope, parent=meat_bedroom
     {x_on_desk
         {message
-            output={@
+            output={
 
 Sitting on your desk is an envelope.
             }
@@ -10,7 +10,7 @@ Sitting on your desk is an envelope.
 
     {x_envelope
         {message
-            output={@
+            output={
 
 You examine the envelope.
 There is a USB stick inside it.
@@ -33,7 +33,7 @@ There is a USB stick inside it.
     {input, syntax=[tplt_syntax]((plug_in_usb))
         {set, logic=[player]((!_objective)), output= }
         {move, logic=hrbr_port, tags=[player]
-            output={@
+            output={
 
 You plug the USB into the computer.
 A program begins to run filling the screen with instructions.

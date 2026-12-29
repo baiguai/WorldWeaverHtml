@@ -1,6 +1,6 @@
 {x_table
     {message
-        output={@
+        output={
 
 The table in the sitting area is small and round.
 
@@ -10,7 +10,7 @@ The table in the sitting area is small and round.
 
 {x_on_table
     {message
-        output={@
+        output={
 
 There is nothing sitting on top of the sitting area table.
 
@@ -20,7 +20,7 @@ There is nothing sitting on top of the sitting area table.
 
 {x_under_table
     {message
-        output={@
+        output={
 
 You don't see anything under the table.
 
@@ -30,7 +30,7 @@ You don't see anything under the table.
 
 {x_behind_table
     {message
-        output={@
+        output={
 
 There is nothing behind the table.
 

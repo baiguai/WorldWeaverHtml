@@ -1,7 +1,7 @@
 {x_entertainment
     {message, repeat=random
         {message
-            output={@
+            output={
 
 You examine the TV and the table it's sitting on.
 The TV is flickering between static noise and blocks of color.
@@ -11,21 +11,21 @@ As you watch it you notice what appear to be words within the static:
             }
         }
         {message
-            output={@
+            output={
 
 You examine the TV and the table it's sitting on.
 The TV is flickering between static noise and blocks of color.
             }
         }
         {message
-            output={@
+            output={
 
 You examine the TV and the table it's sitting on.
 The TV is flickering between static noise and blocks of color.
             }
         }
         {message
-            output={@
+            output={
 
 You examine the TV and the table it's sitting on.
 The TV is flickering between static noise and blocks of color.
@@ -40,7 +40,7 @@ It goes black for a moment then words flash on the screen before it returns to s
 
 {x_on_entertainment
     {message
-        output={@
+        output={
 
 You look on the table, there is a TV that is flickering.
         }
@@ -49,7 +49,7 @@ You look on the table, there is a TV that is flickering.
 
 {x_behind_entertainment
     {message
-        output={@
+        output={
 
 You don't see anything behind the TV and the table it is sitting on.
         }
@@ -58,7 +58,7 @@ You don't see anything behind the TV and the table it is sitting on.
 
 {x_under_entertainment
     {message
-        output={@
+        output={
 
 You don't see anything under the TV and the table it is sitting on.
         }

@@ -1,6 +1,6 @@
 {room, name=NPC Follows the Player, key=follows_room
     {enter_message
-        output={@
+        output={
 You have chosen to test the NPC Follows feature.
 If you push the green button, the thief will follow you as you travel
 from room to room.
@@ -14,7 +14,7 @@ If you push the red button, it will stop following you.
 
     {look
         {message
-            output={@
+            output={
 You look around.
 There is a green button and a red button.
 
@@ -31,7 +31,7 @@ There is a green button and a red button.
     {input, syntax=[tplt_syntax]((greenbutton_push))
         {set, logic=[trv_following_thief]active, output=true }
         {message
-            output={@
+            output={
 You activate the thief's travel.
 
             }
@@ -40,7 +40,7 @@ You activate the thief's travel.
     {input, syntax=[tplt_syntax]((redbutton_push))
         {set, logic=[trv_following_thief]active, output=false }
         {message
-            output={@
+            output={
 You deactivate the thief's travel.
 
             }

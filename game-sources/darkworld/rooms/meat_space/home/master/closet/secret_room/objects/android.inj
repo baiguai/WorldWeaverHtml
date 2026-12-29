@@ -1,6 +1,6 @@
 {x_android
     {message
-        output={@
+        output={
 
 You examine the female android.
 It is created to look like a beautiful, shapely woman.
@@ -31,10 +31,10 @@ You don't see any means of activating it.
     {act, logic=x_android, tags=!_type|room }
 
     {logic
-        logic={@
+        logic={
             ?[room]((lights_on)) = 'true'
         }
-        output={@
+        output={
 
 It is too dark to see its details.
 Maybe if you examine the room, you might find a light switch.

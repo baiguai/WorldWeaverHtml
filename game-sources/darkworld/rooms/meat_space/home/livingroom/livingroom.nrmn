@@ -1,7 +1,7 @@
 {room, key=meat_living_room, name=Living Room
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 West: hallway
 South: kitchen
 East: garage
@@ -14,7 +14,7 @@ East: garage
 
     {story
         {message
-            output={@
+            output={
 
 The entire living room is done in mid-century modern style.
 In the center is a massive conversation pit with a floating fireplace in the
@@ -28,7 +28,7 @@ In the northwest corner is a fully stocked bar.
 
     {look
         {message
-            output={@
+            output={
 
 In the middle of the living room is a large conversation pit with a fireplace
 in the center.
@@ -45,7 +45,7 @@ The hallway is in the southwest corner of the living room.
         }
 
         {logic, name=Living Room tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -67,7 +67,7 @@ The hallway is in the southwest corner of the living room.
 
     {input, syntax=[tplt_syntax]((go_west))
         {move, logic=meat_hallway, tags=[player]
-            output={@
+            output={
 
 You return to the hallway.
 
@@ -77,7 +77,7 @@ You return to the hallway.
 
     {input, syntax=[tplt_syntax]((go_south))
         {move, logic=meat_kitchen, tags=[player]
-            output={@
+            output={
 
 You step into the kitchen.
 
@@ -87,7 +87,7 @@ You step into the kitchen.
 
     {input, syntax=[tplt_syntax]((go_east))
         {move, logic=meat_garage, tags=[player]
-            output={@
+            output={
 
 You enter the garage.
 
@@ -100,7 +100,7 @@ You enter the garage.
 
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

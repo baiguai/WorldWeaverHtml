@@ -1,7 +1,7 @@
 {room, key=club_malloc_storage, name=Storage
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 South: exit the storage room
         }
     }
@@ -12,7 +12,7 @@ South: exit the storage room
 
     {story
         {message
-            output={@
+            output={
 
 Dozens of wires are spilling out from missing panels in the ceiling.
 Parts of it are glitching and not rendering properly.
@@ -27,7 +27,7 @@ There is nothing but junk surrounding you.
 
     {look
         {message
-            output={@
+            output={
 
 Wires are everywhere, along the walls and spilling out of missing panels
 in the ceiling overhead. They are tangled and disorganized.
@@ -44,7 +44,7 @@ There is nothing but junk surrounding you.
         }
 
         {logic, name=Storage tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -62,7 +62,7 @@ There is nothing but junk surrounding you.
 
     {input, syntax=[tplt_syntax]((go_south))
         {move, logic=club_malloc, tags=[player]
-            output={@
+            output={
 
 You exit the storage room.
 
@@ -73,7 +73,7 @@ You exit the storage room.
 
 
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [x] : Room
 [x] : Look
 [x] : Story

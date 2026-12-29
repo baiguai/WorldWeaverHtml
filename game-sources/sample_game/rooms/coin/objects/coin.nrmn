@@ -2,14 +2,14 @@
     {attrib, output=false, tags=moved }
 
     {enter_message
-        output={@
+        output={
 You see a gold coin.
         }
     }
 
     {look
         {message
-            output={@
+            output={
 You see a gold coin.
 
             }
@@ -21,7 +21,7 @@ You see a gold coin.
 
     {input, syntax=[tplt_syntax]((coin_take))
         {move, logic=!_limbo, tags=[self]
-            output={@
+            output={
 You take the gold coin.
 
             }

@@ -2,7 +2,7 @@
 
 {x_tv
     {message
-        output={@
+        output={
 
 The TV in the living room is massive. It is mounted to the wall and can be
 positioned so it can be viewed from any location in the living room.
@@ -19,7 +19,7 @@ They were playing some sort of virtual reality video game when they died.
 
 {x_on_tv
     {message
-        output={@
+        output={
 
 There isn't anything on the TV.
 
@@ -29,7 +29,7 @@ There isn't anything on the TV.
 
 {x_under_tv
     {message
-        output={@
+        output={
 
 You don't see anything under the TV.
 
@@ -39,7 +39,7 @@ You don't see anything under the TV.
 
 {x_behind_tv
     {message
-        output={@
+        output={
 
 There isn't anything behind the TV.
 
@@ -78,7 +78,7 @@ There isn't anything behind the TV.
 {input, syntax=[tplt_syntax]((turn_on_tv))
     {set, logic=[room]((tv_on)), output=true }
     {message
-        output={@
+        output={
 
 You turn on the TV.
 
@@ -89,7 +89,7 @@ You turn on the TV.
 {input, syntax=[tplt_syntax]((turn_off_tv))
     {set, logic=[room]((tv_on)), output=false }
     {message
-        output={@
+        output={
 
 You turn the TV off.
 

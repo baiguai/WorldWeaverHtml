@@ -1,6 +1,6 @@
 {x_stove
     {message
-        output={@
+        output={
 
 The stove is just a standard gas stove.
 
@@ -10,7 +10,7 @@ The stove is just a standard gas stove.
 
 {x_on_stove
     {message
-        output={@
+        output={
 
 There is nothing on the stove.
 
@@ -20,7 +20,7 @@ There is nothing on the stove.
 
 {x_under_stove
     {message
-        output={@
+        output={
 
 There is no space under the stove.
 
@@ -30,7 +30,7 @@ There is no space under the stove.
 
 {x_behind_stove
     {message
-        output={@
+        output={
 
 The stove is set flat against the wall.
 

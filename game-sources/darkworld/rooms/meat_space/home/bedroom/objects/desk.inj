@@ -1,6 +1,6 @@
 {x_desk
     {message
-        output={@
+        output={
 
 Your desk is made up of a thin glass top set on brushed metal legs.
 In lieu of drawers there are a couple of three tiered baskets attached to the bottom of the glass pane.
@@ -11,7 +11,7 @@ They are empty.
 
 {x_on_desk
     {message
-        output={@
+        output={
 
 You look on your desk.
 
@@ -21,7 +21,7 @@ You look on your desk.
 
 {x_behind_desk
     {message
-        output={@
+        output={
 
 You don't see anything behind your desk.
         }
@@ -30,7 +30,7 @@ You don't see anything behind your desk.
 
 {x_under_desk
     {message
-        output={@
+        output={
 
 There is nothing under your desk.
         }

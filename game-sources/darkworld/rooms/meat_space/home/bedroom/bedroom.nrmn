@@ -3,7 +3,7 @@
     {attrib, output=false, tags=dadcalled }
 
     {attrib, tags=navigation
-        output={@
+        output={
 South: exit your room
         }
     }
@@ -14,7 +14,7 @@ South: exit your room
 
     {story
         {message
-            output={@
+            output={
 
 You are in your bedroom.
 
@@ -32,7 +32,7 @@ Against the west wall is your desk
 
     {look
         {message
-            output={@
+            output={
 
 You look around...
 In the north wall is a window that you've taped SciFi posters all over.
@@ -51,7 +51,7 @@ Your dad calls you.
         }
 
         {logic, name=Bedroom Tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -77,7 +77,7 @@ Your dad calls you.
 
     {input, syntax=[tplt_syntax]((go_south))
         {move, logic=meat_hallway, tags=[player]
-            output={@
+            output={
 
 You exit your bedroom.
 
@@ -87,7 +87,7 @@ You exit your bedroom.
 
 
     {dev_note, tags=Objectives, active=true
-        output={@
+        output={
 
 Arm the House Alarm
 ^^ Room: Your Bedroom
@@ -109,7 +109,7 @@ Find Clarenze
 
 
     {dev_note, tags=Testing, active=false
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

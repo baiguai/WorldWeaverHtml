@@ -1,6 +1,6 @@
 {x_on_desk
     {message
-        output={@
+        output={
 
 The computer monitor on your desk is massive. It is wide and curved.
 On the screen is a terminal window... brute force hacking attempts are scrolling up from the bottom of the screen.
@@ -10,7 +10,7 @@ On the screen is a terminal window... brute force hacking attempts are scrolling
 
 {x_monitor
     {message
-        output={@
+        output={
 
 You examine the monitor.
 On the screen is a terminal window. You are currently letting your latest hack tool do its thing.
@@ -20,7 +20,7 @@ On the screen is a terminal window. You are currently letting your latest hack t
 
 {x_on_monitor
     {message
-        output={@
+        output={
 
 There is nothing on your monitor.
         }
@@ -29,7 +29,7 @@ There is nothing on your monitor.
 
 {x_behind_monitor
     {message
-        output={@
+        output={
 
 You don't see anything behind your monitor.
         }
@@ -38,7 +38,7 @@ You don't see anything behind your monitor.
 
 {x_under_monitor
     {message
-        output={@
+        output={
 
 You don't see anything under your monitor.
         }

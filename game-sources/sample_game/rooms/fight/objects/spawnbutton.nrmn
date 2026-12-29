@@ -1,6 +1,6 @@
 {object, parent=fight_room
     {enter_message
-        output={@
+        output={
 
 You see a red button in the center of the room.
 
@@ -9,7 +9,7 @@ You see a red button in the center of the room.
 
     {look
         {message
-            output={@
+            output={
 
 You see a red button in the middle of the room.
             }
@@ -17,14 +17,14 @@ You see a red button in the middle of the room.
     }
 
     {input, syntax=[tplt_syntax]((redbutton_push))
-        output={@
+        output={
 
 You've pressed the button.
 
         }
         {action, output=[room], tags=!_spawn, logic=npc_rat
             {message
-                output={@
+                output={
 
 A rat appears!
                 }

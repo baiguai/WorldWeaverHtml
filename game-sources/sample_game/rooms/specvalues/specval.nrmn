@@ -2,7 +2,7 @@
     {attrib, tags=showthis, output=false }
 
     {enter_message
-        output={@
+        output={
 In this room you will see a message when you look around.
 It will contain special values (Your player's name for example).
         }
@@ -10,7 +10,7 @@ It will contain special values (Your player's name for example).
 
     {look
         {message
-            output={@
+            output={
 Greetings <<[player]name>>.
 
 In this room:

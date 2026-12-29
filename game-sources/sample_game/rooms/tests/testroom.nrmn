@@ -1,6 +1,6 @@
 {room, key=test_room, name=Test Room
     {enter_message
-        output={@
+        output={
 To use this room, enter admin mode, create a macro.
 Store the macro in this game, then run it in test mode.
 Ensure that your macro passes through this room and the tests below will run
@@ -9,7 +9,7 @@ when they are encountered.
 
 
         {logic, name=player_armed_spear, tags=!_test
-            logic={@
+            logic={
 ?[player]((!_armed)) = 'spear_01'
             }
         }
@@ -17,7 +17,7 @@ when they are encountered.
 
     {look
         {message
-            output={@
+            output={
 To use this room, enter admin mode, create a macro.
 Store the macro in this game, then run it in test mode.
 Ensure that your macro passes through this room and the tests below will run

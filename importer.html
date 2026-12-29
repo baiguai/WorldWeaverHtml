@@ -610,7 +610,7 @@
                         currentRow = ix + 1;
                         break;
                     } else {
-                        if (line.replace("{", "") === "@") {
+                        if (line.replace("{", "") !== "@") {
                             autoBreak = true;
                         }
                         continue;

@@ -1,6 +1,6 @@
 {room, name=Arming Room, key=arming_room
     {enter_message
-        output={@
+        output={
 Welcome to the weapon arming room.
 This is a place where you can pick up a weapon.
 Once you have picked it up you can use:
@@ -17,7 +17,7 @@ amount of damage in fights.
 
     {look
         {message
-            output={@
+            output={
 You look around...
 You are in a room where you can pick up a weapon.
 Once you have picked it up you can use:

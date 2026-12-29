@@ -1,7 +1,7 @@
 {room, key=meat_pantry, name=Pantry
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 East: kitchen
         }
     }
@@ -12,7 +12,7 @@ East: kitchen
 
     {story
         {message
-            output={@
+            output={
 
 The pantry is stocked full of containers of emergency supplies as well as
 various pasta noodles and spices.
@@ -26,7 +26,7 @@ is completely empty.
 
     {look
         {message
-            output={@
+            output={
 
 The pantry is filled with oddly empty containers and packages and spices.
 
@@ -34,7 +34,7 @@ The pantry is filled with oddly empty containers and packages and spices.
         }
 
         {logic, name=Pantry tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -48,7 +48,7 @@ The pantry is filled with oddly empty containers and packages and spices.
 
     {input, syntax=[tplt_syntax]((go_east))
         {move, logic=meat_kitchen, tags=[player]
-            output={@
+            output={
 
 You return to the kitchen.
 
@@ -59,7 +59,7 @@ You return to the kitchen.
 
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

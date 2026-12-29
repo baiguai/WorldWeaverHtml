@@ -1,7 +1,7 @@
 {room, key=hrbr_streets, name=Harbor Streets
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 West: enter the Harbor Port
 North: into the heart of the city
 South: harbor
@@ -14,7 +14,7 @@ South: harbor
 
     {story
         {message
-            output={@
+            output={
 
 Buildings surround you, towering overhead.
 In front of you a street glows a neon green. It travels north and south.
@@ -25,7 +25,7 @@ In front of you a street glows a neon green. It travels north and south.
 
     {look
         {message
-            output={@
+            output={
 
 The sky overhead is dark and filled with odd-looking stars. They seem to be
 square in shape and every now and then they glitch a little.
@@ -46,7 +46,7 @@ You hear synthesizer music coming from... somewhere.
         }
 
         {logic, name=Harbor Streets tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -64,7 +64,7 @@ You hear synthesizer music coming from... somewhere.
         // and the game will be VERY difficult for them.
         {set, logic=[itera]parent, output=!_limbo }
         {move, logic=hrbr_port, tags=[player]
-            output={@
+            output={
 
 You enter the Harbor Port.
 
@@ -75,7 +75,7 @@ You enter the Harbor Port.
     {input, syntax=[tplt_syntax]((go_south))
         {move, logic=harbor, tags=itera
             {logic
-                logic={@
+                logic={
                     ?[itera]((have_met)) = 'true'
                     and
                     ?[itera]parent != '!_limbo'
@@ -84,13 +84,13 @@ You enter the Harbor Port.
         }
         {set, logic=[itera]((topic)), output=harbor
             {logic
-                logic={@
+                logic={
                     ?[itera]((have_met)) = 'true'
                 }
             }
         }
         {move, logic=harbor, tags=[player]
-            output={@
+            output={
 
 You go south toward the harbor.
 
@@ -112,7 +112,7 @@ You travel north into the heart of the city.
     
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [x] : Room
 [x] : Look
 [x] : Story

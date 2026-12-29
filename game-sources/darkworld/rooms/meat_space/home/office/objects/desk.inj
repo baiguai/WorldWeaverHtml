@@ -2,7 +2,7 @@
 
 {x_desk
     {message
-        output={@
+        output={
 
 The desk in your parents' office is made of a similar deep colored wood as
 the walls of the room. There is a green felt material on the top surface.
@@ -17,7 +17,7 @@ actually be designed to keep people out.
 
 {x_on_desk
     {message
-        output={@
+        output={
 
 The top of the desk is immaculate. There is a brass pen holder that contains
 two very expensive looking pens. There is also a small wooden box of empty
@@ -29,7 +29,7 @@ envelopes. Nothing else clutters the desk.
 
 {x_under_desk
     {message
-        output={@
+        output={
 
 You crouch down to look under the desk. There is nothing under there.
 
@@ -39,7 +39,7 @@ You crouch down to look under the desk. There is nothing under there.
 
 {x_behind_desk
     {message
-        output={@
+        output={
 
 Behind the desk is a luxurious looking leather chair.
 <?[room]((paper_found)) = 'false'?>
@@ -58,7 +58,7 @@ It is a piece of paper.
 
 {x_paper
     {message
-        output={@
+        output={
 You carefully extract the paper from the gap beneath one of the drawers.
 Written on it is:
 
@@ -96,10 +96,10 @@ You slip the paper back, so it is exactly as you found it.
     {act, logic=x_paper, tags=!_type|room }
 
     {logic
-        logic={@
+        logic={
             ?[room]((paper_found)) = 'true'
         }
-        output={@
+        output={
 
 What paper?
 

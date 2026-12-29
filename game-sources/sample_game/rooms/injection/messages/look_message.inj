@@ -1,6 +1,6 @@
 {look
     {message
-        output={@
+        output={
 You look around. You are in the injection room.
 This demonstrates the power of building your games in script versus using the graphical builder tool.
 

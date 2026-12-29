@@ -1,6 +1,6 @@
 {room, key=md_room, name=Markdown Formatting
     {enter_message
-        output={@
+        output={
 WorldWeaver (WW) uses a custom form of markdown. Due to potential conflicts with inline logic and other
 special values used by WW.
 So see this in action, look around.
@@ -11,7 +11,7 @@ To see how to do it, refer to the help system - OR look at the script used for t
 
     {look
         {message
-            output={@
+            output={
 ## Heading 2 ##
 ### Heading 3 ###
 #### Heading 4 ####

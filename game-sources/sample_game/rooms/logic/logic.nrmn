@@ -3,24 +3,24 @@
     {attrib, output=no, tags=checktwo }
 
     {enter_message
-        output={@
+        output={
 You should NOT see this message.
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((checkone)) = 'yes'
             }
-            output={@
+            output={
 Logic check, number one.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((checktwo)) = 'yes'
             }
-            output={@
+            output={
 Logic check, number two.
             }
         }
@@ -29,7 +29,7 @@ Logic check, number two.
 
     {look
         {message
-            output={@
+            output={
 To test this room, simply leave then return to it.
             }
         }

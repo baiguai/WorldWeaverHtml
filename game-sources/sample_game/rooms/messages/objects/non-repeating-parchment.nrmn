@@ -1,6 +1,6 @@
 {object, name=Non Repeating Parchment, parent=messages_room
     {enter_message
-        output={@
+        output={
 You see a non-repeating message parchment.
 
         }
@@ -9,19 +9,19 @@ You see a non-repeating message parchment.
     {look
         {message, name=Non Repeating Look Group, repeat=none
             {message
-                output={@
+                output={
 This is non-repeating message number 01
 
                 }
             }
             {message
-                output={@
+                output={
 This is non-repeating message number 02
 
                 }
             }
             {message
-                output={@
+                output={
 This is non-repeating message number 03
 
                 }

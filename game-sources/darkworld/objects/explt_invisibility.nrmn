@@ -4,7 +4,7 @@
 
     {x_invisibility
         {message
-            output={@
+            output={
 
 The invisibility exploit has been loaded into your core functionality.
 To use it:
@@ -15,10 +15,10 @@ To use it:
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]parent = [player]
             }
-            {output={@
+            {output={
 
 I'm not sure what you're talking about.
 
@@ -28,7 +28,7 @@ I'm not sure what you're talking about.
 
     {use_invisibility
         {message
-            output={@
+            output={
 
 You activate the invisibility exploit.
 
@@ -43,10 +43,10 @@ You activate the invisibility exploit.
         {act, logic=x_invisibility, tags=!_type|self }
 
         {logic
-            logic={@
+            logic={
                 ?[self]parent = [player]
             }
-            output={@
+            output={
 
 What are you trying to examine?
 
@@ -59,10 +59,10 @@ What are you trying to examine?
         {set, logic=[self]((active)), output=true }
 
         {logic
-            logic={@
+            logic={
                 ?[self]parent = [player]
             }
-            output={@
+            output={
 
 What are you trying to do?
 

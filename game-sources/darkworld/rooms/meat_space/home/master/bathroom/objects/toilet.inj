@@ -1,6 +1,6 @@
 {x_toilet
     {message
-        output={@
+        output={
 
 You examine the toilet, there doesn't seem to be anything strange about it.
 
@@ -10,7 +10,7 @@ You examine the toilet, there doesn't seem to be anything strange about it.
 
 {x_on_toilet
     {message
-        output={@
+        output={
 
 There isn't anything on the toilet.
 
@@ -20,7 +20,7 @@ There isn't anything on the toilet.
 
 {x_under_toilet
     {message
-        output={@
+        output={
 
 There isn't anything under the toilet.
 
@@ -30,7 +30,7 @@ There isn't anything under the toilet.
 
 {x_behind_toilet
     {message
-        output={@
+        output={
 
 You don't see anything behind the toilet.
 

@@ -1,7 +1,7 @@
 {room, key=meat_kitchen, name=Kitchen
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 North: living room
 West: pantry
         }
@@ -13,7 +13,7 @@ West: pantry
 
     {story
         {message
-            output={@
+            output={
 
 In the west wall is a small door to the pantry.
 Along the south wall is a long counter with sinks and a stove.
@@ -25,7 +25,7 @@ In the northeast corner is a small dining room table and chairs.
 
     {look
         {message
-            output={@
+            output={
 
 The kitchen is bright and gives the vibes of spring.
 The south wall is mostly comprised of bay windows and angled skylights above.
@@ -39,7 +39,7 @@ beyond a stand up freezer.
         }
 
         {logic, name=Kitchen tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -59,7 +59,7 @@ beyond a stand up freezer.
 
     {input, syntax=[tplt_syntax]((go_north))
         {move, logic=meat_living_room, tags=[player]
-            output={@
+            output={
 
 You return to the living room.
 
@@ -69,7 +69,7 @@ You return to the living room.
 
     {input, syntax=[tplt_syntax]((go_west))
         {move, logic=meat_pantry, tags=[player]
-            output={@
+            output={
 
 You step into the pantry.
 
@@ -81,7 +81,7 @@ You step into the pantry.
 
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

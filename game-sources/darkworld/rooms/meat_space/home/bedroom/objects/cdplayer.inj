@@ -3,7 +3,7 @@
 
     {story
         {message
-            output={@
+            output={
 
 You see a CD player.
 
@@ -11,7 +11,7 @@ You see a CD player.
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((moved)) = 'true'
                 and
                 ?[self]parent = [room]
@@ -21,14 +21,14 @@ You see a CD player.
 
     {look
         {message
-            output={@
+            output={
 
 You see a CD player.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((moved)) = 'true'
                 and
                 ?[self]parent = [room]
@@ -38,7 +38,7 @@ You see a CD player.
 
     {x_under_bed
         {message
-            output={@
+            output={
 
 You see a CD player.
 
@@ -46,7 +46,7 @@ You see a CD player.
         }
 
         {logic
-            logic={@
+            logic={
                 [self]((moved)) = 'false'
             }
         }
@@ -54,7 +54,7 @@ You see a CD player.
 
     {x_cdplayer
         {message
-            output={@
+            output={
 
 The CD player has a transparent body. Its mechanical components within have
 bright accent colors and a thin band of glowing light runs along the corner of
@@ -73,7 +73,7 @@ It appears to be empty.
 
     {input, syntax=[tplt_syntax]((cdplayer_take))
         {move, logic=[player], tags=[self]
-            output={@
+            output={
 
 You take the CD player.
             }
@@ -85,7 +85,7 @@ You take the CD player.
 
     {input, syntax=[tplt_syntax]((cdplayer_drop))
         {move, logic=[room], tags=[self]
-            output={@
+            output={
 
 You drop the CD player.
             }

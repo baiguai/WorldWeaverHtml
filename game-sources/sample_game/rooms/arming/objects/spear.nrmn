@@ -3,7 +3,7 @@
     {attrib, output=a spear, tags=!_title }
 
     {enter_message
-        output={@
+        output={
 You see a spear.
 
         }
@@ -11,7 +11,7 @@ You see a spear.
 
     {look
         {message
-            output={@
+            output={
 You see a spear.
 
             }
@@ -23,7 +23,7 @@ You see a spear.
 
     {input, syntax=[tplt_syntax]((spear_take))
         {move, logic=[player], tags=[self]
-            output={@
+            output={
 You take the spear.
             }
         }
@@ -32,13 +32,13 @@ You take the spear.
 
     {input, syntax=[tplt_syntax]((spear_drop))
         {move, logic=[room], tags=[self]
-            output={@
+            output={
 You drop the spear.
             }
         }
         {set, logic=[self]tags, output=-inventory }
         {logic, logic=?[self]parent = [player]
-            output={@
+            output={
 You aren't carrying that item.
             }
         }

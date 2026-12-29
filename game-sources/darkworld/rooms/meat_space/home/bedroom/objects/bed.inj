@@ -1,6 +1,6 @@
 {x_bed
     {message
-        output={@
+        output={
 
 Your bed is surprisingly large.
 Sheets and blankets are thrown and piled over the mattress. A lone oversize pillow sits at the head.
@@ -12,7 +12,7 @@ Sheets and blankets are thrown and piled over the mattress. A lone oversize pill
 
 {x_on_bed
     {message
-        output={@
+        output={
 
 On your bed there are various blankets kind of thrown over its surface. The topmost blanket is a shiny chrome. There is a large pile of pillows near the head of the bed.
         }
@@ -21,7 +21,7 @@ On your bed there are various blankets kind of thrown over its surface. The topm
 
 {x_behind_bed
     {message
-        output={@
+        output={
 
 As you are looking behind your bed you notice a string around one of the bedposts. It is a chrome bubble-shaped mask.
         }
@@ -30,7 +30,7 @@ As you are looking behind your bed you notice a string around one of the bedpost
 
 {x_under_bed
     {message
-        output={@
+        output={
 
 Under your bed there are some candy wrappers and a few pairs of socks that appear to have been kicked under it.
         }

@@ -1,13 +1,13 @@
 {npc, name=Traveling Ranger, parent=path_room
     {enter_message
-        output={@
+        output={
 The ranger is there.
         }
     }
 
     {look
         {message
-            output={@
+            output={
 You see a ranger.
 
             }
@@ -16,7 +16,7 @@ You see a ranger.
 
     {travel, key=trv_path_ranger, logic=[path|home|gold_room|home|path_room], active=false
         {message, tags=!_enter
-            output={@
+            output={
 The Ranger enters the room.
 
             }
