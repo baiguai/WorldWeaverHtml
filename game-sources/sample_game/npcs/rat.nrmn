@@ -9,33 +9,33 @@
 
     {attrib, output=rat_claws_01, tags=!_armed|name }
     {attrib, tags=!_hitmsg
-        output={@
+        output={
 You have hit the rat.
 
         }
     }
     {attrib, tags=!_missmsg
-        output={@
+        output={
 You have attacked the rat, but missed.
 
         }
     }
     {attrib, tags=!_killmsg
-        output={@
+        output={
 You have killed the rat.
 
         }
     }
 
     {attrib, tags=!_hitplayermsg
-        output={@
+        output={
 The rat has attacked you!
 
         }
     }
 
     {attrib, tags=!_missplayermsg
-        output={@
+        output={
 The rat has attacked you, but missed.
 
         }
@@ -44,7 +44,7 @@ The rat has attacked you, but missed.
     {look
         {attack, logic=[player] }
         {message
-            output={@
+            output={
 
 You see a rat.
 

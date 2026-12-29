@@ -1,6 +1,6 @@
 {x_bookshelf
     {message
-        output={@
+        output={
 
 The bookshelf is set into the east wall so its sides and back are made of
 the same paneling as the room. The shelves are thick glass panes with small
@@ -16,7 +16,7 @@ exaggeratedly large antlers.
 
 {x_on_bookshelf
     {message
-        output={@
+        output={
 
 There are some abstract sculptures on a couple of the shelves.
 A handful of books on another, held upright by two brass deer heads with
@@ -30,7 +30,7 @@ exaggeratedly large antlers.
 
 {x_books
     {message
-        output={@
+        output={
 
 You examine the few books that are on the shelf.
 There are a couple of business and philosophy books.
@@ -42,7 +42,7 @@ An old sailor's journal and a book on cybersecurity.
 
 {x_on_books
     {message
-        output={@
+        output={
 
 There is nothing on the books.
 
@@ -52,7 +52,7 @@ There is nothing on the books.
 
 {x_under_books
     {message
-        output={@
+        output={
 
 You go through, lifting each book.
 You don't see anything.
@@ -63,7 +63,7 @@ You don't see anything.
 
 {x_behind_books
     {message
-        output={@
+        output={
 
 There isn't anything behind the books.
 
@@ -74,7 +74,7 @@ There isn't anything behind the books.
 
 {x_cybersec_book
     {message
-        output={@
+        output={
 
 You thumb through the cybersecurity book.
 One of the pages has been dog eared. You turn there and read.

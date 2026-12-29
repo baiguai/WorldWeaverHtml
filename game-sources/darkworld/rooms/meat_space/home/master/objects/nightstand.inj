@@ -1,6 +1,6 @@
 {x_nightstand
     {message
-        output={@
+        output={
 
 The nightstand is beside the bed.
 The only item sitting on it is a glass panel alarm clock.
@@ -11,7 +11,7 @@ The only item sitting on it is a glass panel alarm clock.
 
 {x_on_nightstand
     {message
-        output={@
+        output={
 
 The only item sitting on it is a glass panel alarm clock.
 
@@ -21,7 +21,7 @@ The only item sitting on it is a glass panel alarm clock.
 
 {x_under_nightstand
     {message
-        output={@
+        output={
 
 There is nothing under the nightstand.
 
@@ -31,7 +31,7 @@ There is nothing under the nightstand.
 
 {x_behind_nightstand
     {message
-        output={@
+        output={
 
 You don't see anything behind the nightstand.
 

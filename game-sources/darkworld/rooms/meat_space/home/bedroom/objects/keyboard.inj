@@ -1,6 +1,6 @@
 {x_on_desk
     {message
-        output={@
+        output={
 
 There is a keyboard.
         }
@@ -9,7 +9,7 @@ There is a keyboard.
 
 {x_keyboard
     {message
-        output={@
+        output={
 
 Your computer keyboard is actually pretty unremarkable. You've never really been into 'fancy' keyboards.
         }
@@ -18,7 +18,7 @@ Your computer keyboard is actually pretty unremarkable. You've never really been
 
 {x_on_keyboard
     {message
-        output={@
+        output={
 
 You look on your keyboard.
 There is nothing on it.
@@ -28,7 +28,7 @@ There is nothing on it.
 
 {x_under_keyboard
     {message
-        output={@
+        output={
 
 You look under your keyboard. There is a piece of tape stuck to the desk that says:
 **#[#ffff00]R3dF0x1#**
@@ -41,7 +41,7 @@ You look under your keyboard. There is a piece of tape stuck to the desk that sa
 
 {x_behind_keyboard
     {message
-        output={@
+        output={
 
 There is nothing behind your keyboard.
         }

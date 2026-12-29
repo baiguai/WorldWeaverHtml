@@ -1,6 +1,6 @@
 {object, name=Key, syntax=[tplt_syntax]((key_id)), parent=taking_room
     {enter_message
-        output={@
+        output={
 You see a key.
 
         }
@@ -8,14 +8,14 @@ You see a key.
 
     {look
         {message
-            output={@
+            output={
 
 You see a key.
             }
         }
 
         {logic
-            logic={@
+            logic={
 ?[self]parent = [room]
             }
         }
@@ -24,12 +24,12 @@ You see a key.
 
     {input, syntax=[tplt_syntax]((key_take))
         {move, logic=[player], tags=[self]
-            output={@
+            output={
 You take the key.
             }
         }
         {set, logic=[self]tags
-            output={@
+            output={
 +inventory
             }
         }

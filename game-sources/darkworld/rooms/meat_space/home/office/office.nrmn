@@ -1,7 +1,7 @@
 {room, key=meat_office, name=Office
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 South: exit the office
         }
     }
@@ -12,7 +12,7 @@ South: exit the office
 
     {story
         {message
-            output={@
+            output={
 
 Your parents' office is deceptively luxurious in appearance.
 The walls are deep red wood paneling. There are brass wall sconces that light
@@ -29,7 +29,7 @@ It's just boring work stuff.
 
     {look
         {message
-            output={@
+            output={
 
 In the north end of the office is a desk.
 There is a bookshelf set into the east wall.
@@ -38,7 +38,7 @@ In the west end of the room are two black leather chairs.
         }
 
         {logic, name=Office tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -57,7 +57,7 @@ In the west end of the room are two black leather chairs.
 
     {input, syntax=[tplt_syntax]((go_south))
         {move, logic=meat_hallway, tags=[player]
-            output={@
+            output={
 
 You exit the office.
 
@@ -68,7 +68,7 @@ You exit the office.
 
 
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

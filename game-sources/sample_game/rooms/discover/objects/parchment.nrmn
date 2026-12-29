@@ -4,13 +4,13 @@
 
     {look
         {message
-            output={@
+            output={
 You see a rolled up parchement.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]parent = [room]
                 and
                 ?[self]((parchment_moved)) = 'true'
@@ -20,7 +20,7 @@ You see a rolled up parchement.
 
     {x_tables
         {message
-            output={@
+            output={
 
 You see a partially rolled up piece of parchment sitting on one of the tables.
             }
@@ -29,7 +29,7 @@ You see a partially rolled up piece of parchment sitting on one of the tables.
         {set, logic=[self]((parchment_found)), output='true' }
 
         {logic
-            logic={@
+            logic={
                 ?[self]parent = 'discover_room'
                 and
                 ?[self]((parchment_moved)) = 'false'
@@ -39,17 +39,17 @@ You see a partially rolled up piece of parchment sitting on one of the tables.
 
     {x_parchment
         {message
-            output={@
+            output={
 You examine the parchment.
 The words on the parchment appear to be written in ancient elven tongue.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((parchment_found)) = 'true'
             }
-            output={@
+            output={
 I'm not sure what you're trying to examine.
             }
         }
@@ -63,7 +63,7 @@ I'm not sure what you're trying to examine.
 
     {input, syntax=[tplt_syntax]((parchment_take))
         {move, logic=[player], tags=[self]
-            output={@
+            output={
 You pick up the parchment.
             }
         }
@@ -71,10 +71,10 @@ You pick up the parchment.
         {set, logic=[self]((parchment_moved)), output=true }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((parchment_found)) = 'true'
             }
-            output={@
+            output={
 I'm not sure what you're trying to take.
             }
         }
@@ -82,7 +82,7 @@ I'm not sure what you're trying to take.
 
     {input, syntax=[tplt_syntax]((parchment_drop))
         {move, logic=[room], tags=[self]
-            output={@
+            output={
 You drop the parchment.
             }
         }
@@ -90,10 +90,10 @@ You drop the parchment.
         {set, logic=[self]tags, output=-inventory }
 
         {logic
-            logic={@
+            logic={
                 ?[self]parent = [player]
             }
-            output={@
+            output={
 You aren't carrying a parchment.
             }
         }

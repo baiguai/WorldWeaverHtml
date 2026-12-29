@@ -1,7 +1,7 @@
 {room, key=meat_master_closet, name=Closet
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 North: back to the master bedroom
         }
     }
@@ -12,7 +12,7 @@ North: back to the master bedroom
 
     {story
         {message
-            output={@
+            output={
 
 You are in the walk in closet.
 There is a barely noticeable door in the west wall.
@@ -23,7 +23,7 @@ There is a barely noticeable door in the west wall.
 
     {look
         {message
-            output={@
+            output={
 
 You see lots of clothes and a display table in the center with ties and watches
 in it.
@@ -33,7 +33,7 @@ Set into the west wall is a small door that you can barely see.
         }
 
         {logic, name=Closet tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -41,7 +41,7 @@ Set into the west wall is a small door that you can barely see.
 
     {x_door
         {message
-            output={@
+            output={
 
 The door is made of brushed steel.
 There is an access panel set into it that consists of a screen and a full
@@ -60,7 +60,7 @@ keyboard beneath it.
 
     {input, syntax=[tplt_syntax]((go_north))
         {move, logic=meat_master_bedroom, tags=[player]
-            output={@
+            output={
 
 You return to your parents' bedroom.
 
@@ -74,7 +74,7 @@ You return to your parents' bedroom.
 
     {input, syntax=[tplt_syntax]((pwd_aph))
         {move, logic=meat_closet_secret, tags=[player]
-            output={@
+            output={
 
 You enter the door.
 
@@ -84,7 +84,7 @@ You enter the door.
     
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

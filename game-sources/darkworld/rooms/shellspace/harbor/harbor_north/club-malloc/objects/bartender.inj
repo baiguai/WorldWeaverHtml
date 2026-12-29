@@ -1,6 +1,6 @@
 {x_bartender
     {message
-        output={@
+        output={
 
 You examine the bartender...
 

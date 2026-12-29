@@ -1,6 +1,6 @@
 {npc, name=Following Thief, parent=follows_room
     {enter_message
-        output={@
+        output={
 The thief follows you.
 
         }
@@ -10,7 +10,7 @@ The thief follows you.
 
     {look
         {message
-            output={@
+            output={
 You see a thief.
 
             }
@@ -19,7 +19,7 @@ You see a thief.
 
     {travel, key=trv_following_thief, logic=[follow|player], tags=nav, active=false
         {message, tags=!_enter
-            output={@
+            output={
 The thief follows you.
 
             }

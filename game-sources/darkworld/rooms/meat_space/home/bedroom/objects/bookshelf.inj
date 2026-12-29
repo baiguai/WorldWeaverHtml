@@ -1,6 +1,6 @@
 {x_bookshelf
     {message
-        output={@
+        output={
 
 You examine your bookshelf. It is made of dull dark metal.
 The items on the shelf are in disarray. It's mostly just beat up old books, games, and figurines.
@@ -11,7 +11,7 @@ You really should straighten up all your stuff.
 
 {x_on_bookshelf
     {message
-        output={@
+        output={
 
 The items on the shelf are in disarray. It's mostly just beat up old books, games, and figurines.
         }
@@ -20,7 +20,7 @@ The items on the shelf are in disarray. It's mostly just beat up old books, game
 
 {x_behind_bookshelf
     {message
-        output={@
+        output={
 
 Behind your bookshelf is an old techno party poster, crumpled up on the floor, and an old umbrella that probably doesn't even open anymore.
         }
@@ -29,7 +29,7 @@ Behind your bookshelf is an old techno party poster, crumpled up on the floor, a
 
 {x_under_bookshelf
     {message
-        output={@
+        output={
 
 Under the bookshelf is just some garbage and LOTS of dust.
         }

@@ -1,7 +1,7 @@
 {room, key=club_malloc_upst, name=Club Malloc Upstairs
     {attrib, output=false, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 Down: go downstairs
 West: cross hall
         }
@@ -13,7 +13,7 @@ West: cross hall
 
     {story
         {message
-            output={@
+            output={
 
 You are in the east end of a long narrow hall.
 There is a tall man standing at the end of it.
@@ -24,7 +24,7 @@ There is a tall man standing at the end of it.
 
     {look
         {message
-            output={@
+            output={
 
 You are in the east end of a long narrow hall.
 There are no doors or other details.
@@ -36,7 +36,7 @@ and attach to various parts of his body.
         }
 
         {logic, name=Club Malloc Upstairs tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -46,7 +46,7 @@ and attach to various parts of his body.
 
     {input, syntax=[tplt_syntax]((go_west))
         {move, logic=club_malloc_upst_w, tags=[player]
-            output={@
+            output={
 
 You cross the hall.
 
@@ -56,7 +56,7 @@ You cross the hall.
 
     {input, syntax=[tplt_syntax]((go_down))
         {move, logic=club_malloc, tags=[player]
-            output={@
+            output={
 
 You descend the stairs.
 
@@ -71,7 +71,7 @@ You descend the stairs.
     
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [ ] : Room
 [ ] : Look
 [ ] : Story

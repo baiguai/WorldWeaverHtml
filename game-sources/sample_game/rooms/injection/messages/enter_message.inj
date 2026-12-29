@@ -1,5 +1,5 @@
 {enter_message
-    output={@
+    output={
 You are in a room that demonstrates both full path injection,
 as well as relative path injection.
 

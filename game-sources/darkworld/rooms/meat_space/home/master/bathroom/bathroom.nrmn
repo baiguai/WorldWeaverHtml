@@ -1,7 +1,7 @@
 {room, key=meat_master_bathroom, name=Master Bathroom
     {attrib, output=true, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 East: master bedroom
         }
     }
@@ -12,7 +12,7 @@ East: master bedroom
 
     {story
         {message
-            output={@
+            output={
 
 The bathroom is very luxurious.
 There are small spotlights overhead and the entire room is lined with slate tiles.
@@ -23,7 +23,7 @@ There are small spotlights overhead and the entire room is lined with slate tile
 
     {look
         {message
-            output={@
+            output={
 
 There are two sinks and a large mirror along the west wall.
 In the north east corner of the room is a large oval bathtub.
@@ -34,7 +34,7 @@ And in the south end of the room is an expansive shower in a glass enclosure.
         }
 
         {logic, name=Bathroom tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -53,7 +53,7 @@ And in the south end of the room is an expansive shower in a glass enclosure.
 
     {input, syntax=[tplt_syntax]((go_east))
         {move, logic=meat_master_bedroom, tags=[player]
-            output={@
+            output={
 
 You return to your parents' bedroom...
 
@@ -64,7 +64,7 @@ You return to your parents' bedroom...
 
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [X] : Room
 [X] : Look
 [X] : Story

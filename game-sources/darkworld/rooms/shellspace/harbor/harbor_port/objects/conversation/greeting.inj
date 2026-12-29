@@ -1,6 +1,6 @@
 {look
     {message
-        output={@
+        output={
 
 You see a strange man.
 He is wearing a long black trench coat and half of his face is covered in
@@ -24,7 +24,7 @@ look around."
     }
 
     {logic
-        logic={@
+        logic={
             ?[room]((topic)) = 'greeting'
         }
     }

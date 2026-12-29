@@ -1,6 +1,6 @@
 {room, name=Lazer Gun Room, key=lazer_room
     {enter_message
-        output={@
+        output={
 You are in the lazer gun room.
 
         }
@@ -8,7 +8,7 @@ You are in the lazer gun room.
 
     {look
         {message
-            output={@
+            output={
 You look around...
 This is the lazer gun test room.
 

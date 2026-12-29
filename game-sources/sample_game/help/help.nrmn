@@ -1,7 +1,7 @@
 {global, key=help_main
     {help_home
         {message
-            output={@
+            output={
 Welcome to the Sample Game help system.
 
 <strong style="color: #ffff00;">? commands</strong> : Commands Help
@@ -15,7 +15,7 @@ Welcome to the Sample Game help system.
 
     {help_commands
         {message
-            output={@
+            output={
 Interactive Fiction follows some common conventions. The commands below are some of these:
 
 <strong style="color: #ffff00;">look or l</strong> : To look around.

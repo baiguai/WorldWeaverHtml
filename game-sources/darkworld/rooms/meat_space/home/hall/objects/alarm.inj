@@ -1,6 +1,6 @@
 {story
     {message
-        output={@
+        output={
 
 You see an alarm panel on the wall.
 
@@ -10,7 +10,7 @@ You see an alarm panel on the wall.
 
 {look
     {message
-        output={@
+        output={
 
 You see an alarm panel on the wall.
 
@@ -20,7 +20,7 @@ You see an alarm panel on the wall.
 
 {x_alarm
     {message
-        output={@
+        output={
 
 The alarm panel consists of a small status indicator screen.
 <?[game]((alarm_set)) = 'false'?>
@@ -52,7 +52,7 @@ The alarm is currently armed.
     {set, logic=[game]((alarm_set)), output=true }
     {set, output=Jack into Shellspace, logic=[player]((!_objective)) }
     {message
-        output={@
+        output={
 
 You arm the house alarm.
 

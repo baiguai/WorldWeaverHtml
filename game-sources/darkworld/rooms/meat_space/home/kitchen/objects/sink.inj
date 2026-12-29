@@ -2,7 +2,7 @@
 
 {x_sink
     {message
-        output={@
+        output={
 
 The sink is shockingly dirty. And something seems off about it.
 
@@ -12,7 +12,7 @@ The sink is shockingly dirty. And something seems off about it.
 
 {x_in_sink
     {message
-        output={@
+        output={
 
 You look in the sink. It is absolutely filthy with rotten old bits of food
 and grime.
@@ -32,7 +32,7 @@ A lot of hair.
 
 {x_under_sink
     {message
-        output={@
+        output={
 
 Under the sink is a cabinet filled with cleaning supplies.
 

@@ -1,6 +1,6 @@
 {x_screens
     {message
-        output={@
+        output={
 
 You check out the screens along the outer wall of the port. They are all
 flickering bits of source code and encrypted messages or information across
@@ -12,7 +12,7 @@ them. Some of the data appears to be debugging logs... for Shellspace itself!
 
 {x_behind_screens
     {message
-        output={@
+        output={
 
 You look behind the screens that are low enough on the wall for you to glimpse
 at. Each one has a strange looking cylinder attached to the back of it.

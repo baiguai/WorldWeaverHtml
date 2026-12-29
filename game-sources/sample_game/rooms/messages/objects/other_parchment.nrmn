@@ -1,6 +1,6 @@
 {object, name=OTHER Repeating Parchment, parent=messages_room
     {enter_message
-        output={@
+        output={
 You see an 'other' repeating message parchment.
 
         }
@@ -9,19 +9,19 @@ You see an 'other' repeating message parchment.
     {look
         {message, name=Non Repeating Look Group, repeat=[room]((oth_idx))
             {message
-                output={@
+                output={
 This is 'other' message 01.
 
                 }
             }
             {message
-                output={@
+                output={
 This is 'other' message 02.
 
                 }
             }
             {message
-                output={@
+                output={
 This is 'other' message 03.
 
                 }

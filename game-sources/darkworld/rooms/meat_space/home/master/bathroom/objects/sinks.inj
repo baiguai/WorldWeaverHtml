@@ -1,6 +1,6 @@
 {x_sink
     {message
-        output={@
+        output={
 
 The sinks appear to be very expensive but you don't see anything odd about
 them.
@@ -11,7 +11,7 @@ them.
 
 {x_under_sink
     {message
-        output={@
+        output={
 
 There is nothing under the sinks.
 

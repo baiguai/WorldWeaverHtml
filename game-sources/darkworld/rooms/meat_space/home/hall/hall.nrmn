@@ -2,7 +2,7 @@
     {attrib, output=true, tags=tested }
 
     {attrib, tags=navigation
-        output={@
+        output={
 North: enter your room
 North East: enter the office
 East: enter the living room
@@ -16,7 +16,7 @@ South: enter the master bedroom
 
     {story
         {message
-            output={@
+            output={
 
 The house has one primary hallway.
 There are a couple of skylights overhead that let sunlight in.
@@ -29,7 +29,7 @@ somewhat like an art gallery.
 
     {look
         {message
-            output={@
+            output={
 
 You are in the hallway.
 Your bedroom is at the west end of the hall, your door is set into the north
@@ -43,7 +43,7 @@ The east end of the hall leads into the living room.
         }
 
         {logic, name=Hallway tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -57,7 +57,7 @@ The east end of the hall leads into the living room.
 
     {input, syntax=[tplt_syntax]((go_north))
         {move, logic=meat_bedroom, tags=[player]
-            output={@
+            output={
 
 You go back into your bedroom.
 
@@ -67,7 +67,7 @@ You go back into your bedroom.
 
     {input, syntax=[tplt_syntax]((go_north_east))
         {move, logic=meat_office, tags=[player]
-            output={@
+            output={
 
 You enter the office.
 
@@ -77,7 +77,7 @@ You enter the office.
 
     {input, syntax=[tplt_syntax]((go_south))
         {move, logic=meat_master_bedroom, tags=[player]
-            output={@
+            output={
 
 You nervously enter the master bedroom.
 
@@ -87,7 +87,7 @@ You nervously enter the master bedroom.
 
     {input, syntax=[tplt_syntax]((go_east))
         {move, logic=meat_living_room, tags=[player]
-            output={@
+            output={
 
 You step into the living room.
 
@@ -98,7 +98,7 @@ You step into the living room.
 
 
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [x] : Room
 [x] : Look
 [x] : Story

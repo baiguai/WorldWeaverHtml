@@ -4,14 +4,14 @@
 
     {x_on_desk
         {message
-            output={@
+            output={
 
 Sitting on your desk is a lone CD. It is unlabeled.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((moved)) = 'false'
             }
         }
@@ -19,7 +19,7 @@ Sitting on your desk is a lone CD. It is unlabeled.
 
     {x_cd
         {message
-            output={@
+            output={
 
 You examine the cd.
 You know this CD VERY well!
@@ -29,7 +29,7 @@ You know this CD VERY well!
 
     {story
         {message
-            output={@
+            output={
 
 You see a CD.
 
@@ -37,7 +37,7 @@ You see a CD.
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((moved)) = 'true'
                 and
                 ?[self]parent = [room]
@@ -49,14 +49,14 @@ You see a CD.
 
     {look
         {message
-            output={@
+            output={
 
 You see a CD.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((moved)) = 'true'
                 and
                 ?[self]parent = [room]
@@ -68,7 +68,7 @@ You see a CD.
 
     {play_cd
         {message
-            output={@
+            output={
 
 You play the CD...
 The frenetic beats and pulsing distorted bass of a local Drum and Bass band blasts through the headphones that are plugged into it. This is the song that unlocked the key to Shellspace!
@@ -92,7 +92,7 @@ Take you there.
 
     {input, syntax=[tplt_syntax]((cd_take))
         {move, logic=[player], tags=[self]
-            output={@
+            output={
 
 You take the CD.
             }
@@ -104,7 +104,7 @@ You take the CD.
 
     {input, syntax=[tplt_syntax]((cd_drop))
         {move, logic=[room], tags=[self]
-            output={@
+            output={
 
 You drop the CD.
             }
@@ -116,7 +116,7 @@ You drop the CD.
 
     {input, syntax=[tplt_syntax]((cd_put_in_player))
         {move, logic=[room], tags=[self]
-            output={@
+            output={
 
 You put the CD in the player.
 
@@ -125,10 +125,10 @@ You put the CD in the player.
         }
 
         {logic
-            logic={@
+            logic={
                 ?[mt_cd_player]parent = [player]
             }
-            output={@
+            output={
 
 Umm... You aren't carrying a CD player.
             }
@@ -143,20 +143,20 @@ Umm... You aren't carrying a CD player.
         {act, logic=play_cd, tags=!_type|room }
 
         {logic
-            logic={@
+            logic={
                 ?[mt_cd_player]parent = [player]
             }
-            output={@
+            output={
 
 Umm... You aren't carrying a CD player.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((in_player)) = 'true'
             }
-            output={@
+            output={
 
 There is no CD in the CD player.
             }

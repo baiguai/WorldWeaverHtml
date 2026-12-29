@@ -1,6 +1,6 @@
 {object, name=Box, parent=taking_room
     {enter_message
-        output={@
+        output={
 You see a box.
 
         }
@@ -8,14 +8,14 @@ You see a box.
 
     {look
         {message
-            output={@
+            output={
 
 You see a box.
             }
         }
 
         {logic
-            logic={@
+            logic={
 ?[self]parent = [room]
             }
         }
@@ -23,7 +23,7 @@ You see a box.
 
     {examine_box
         {act, logic=look, tags=!_type|children
-            output={@
+            output={
 You examine the box.
 
             }
@@ -33,7 +33,7 @@ You examine the box.
 
     {input, syntax=[tplt_syntax]((box_put))
         {move, logic=[self], tags=[syntax]
-            output={@
+            output={
 You put the [target] in the box.
 
             }

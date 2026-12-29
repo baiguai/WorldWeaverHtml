@@ -1,7 +1,7 @@
 {room, key=hrbr_prom, name=Harbor Promenade
     {attrib, output=false, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 East: harbor
         }
     }
@@ -12,7 +12,7 @@ East: harbor
 
     {story
         {message
-            output={@
+            output={
 
 The promenade extends along the width of the harbor, westward.
 
@@ -22,7 +22,7 @@ The promenade extends along the width of the harbor, westward.
 
     {look
         {message
-            output={@
+            output={
 
 The harbor promenade is beautiful.
 The gently meandering path runs along the northern edge of the harbor west
@@ -39,7 +39,7 @@ evening.
         }
 
         {logic, name=Harbor Promenade tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -52,7 +52,7 @@ evening.
 
     {input, syntax=[tplt_syntax]((go_east))
         {move, logic=harbor, tags=[player]
-            output={@
+            output={
 
 You go east to the harbor proper.
 
@@ -63,7 +63,7 @@ You go east to the harbor proper.
     
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [x] : Room
 [x] : Look
 [x] : Story

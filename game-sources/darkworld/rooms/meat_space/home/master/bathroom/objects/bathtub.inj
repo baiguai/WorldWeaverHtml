@@ -1,6 +1,6 @@
 {x_bathtub
     {message
-        output={@
+        output={
 
 The bathtub is large and oval in shape.
 There are jets set all around its circumference.
@@ -11,7 +11,7 @@ There are jets set all around its circumference.
 
 {x_on_bathtub
     {message
-        output={@
+        output={
 
 There is nothing on the bathtub.
 
@@ -21,7 +21,7 @@ There is nothing on the bathtub.
 
 {x_behind_bathtub
     {message
-        output={@
+        output={
 
 You don't see anything behind the bathtub.
 

@@ -1,6 +1,6 @@
     {help_admin
         {message
-            output={@
+            output={
 #[#ffff00]**Cruise Ship Items**#
 * invite_chip - Join the secret society.
 * lcd_watch - ??

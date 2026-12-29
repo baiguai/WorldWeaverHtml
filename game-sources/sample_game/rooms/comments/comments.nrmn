@@ -1,6 +1,6 @@
 {room, key=comments_room, name=Comments Test
     {enter_message
-        output={@
+        output={
 Welcome to the comments test. Use the command 'look' or simply 'l'. If the only text you see is:
 
 Testing Comments.
@@ -11,7 +11,7 @@ The comments test has succeeded.
 
     {look
         {message
-            output={@
+            output={
 Testing Comments.
             }
         }

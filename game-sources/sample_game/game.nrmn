@@ -6,7 +6,7 @@
     {attrib, output=#000, tags=!_ui_background }
     {attrib, output=#fff, tags=!_ui_foreground }
     {attrib, tags=!_error
-        output={@
+        output={
 I don't understand what you are trying to do.
         }
     }
@@ -15,13 +15,13 @@ I don't understand what you are trying to do.
 
 
     {message, tags=!_die
-        output={@
+        output={
 You have died.
         }
     }
 
     {message, tags=!_start
-        output={@
+        output={
                                                   
 ┏┓       ┓    ┏┓       
 ┗┓┏┓┏┳┓┏┓┃┏┓  ┃┓┏┓┏┳┓┏┓

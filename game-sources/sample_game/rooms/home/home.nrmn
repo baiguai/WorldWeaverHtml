@@ -1,6 +1,6 @@
 {room, key=home, name=Testing Home Room
     {enter_message
-        output={@
+        output={
 Welcome to the WorldWeaver Testing Game.
 {inject, logic=./instruct.inj }
         }
@@ -8,7 +8,7 @@ Welcome to the WorldWeaver Testing Game.
 
     {look
         {message
-            output={@
+            output={
 You are in the testing room.
 {inject, logic=./instruct.inj }
             }
@@ -23,7 +23,7 @@ You are in the testing room.
 
     {input, syntax=(arming)
         {move, logic=arming_room, tags=[player]
-            output={@
+            output={
 You have decided to test arming weapons.
 
             }
@@ -31,7 +31,7 @@ You have decided to test arming weapons.
     }
     {input, syntax=(coin)
         {move, logic=coin_room, tags=[player]
-            output={@
+            output={
 You have decided to test receiving money.
 
             }
@@ -39,14 +39,14 @@ You have decided to test receiving money.
     }
     {input, syntax=(debugging)
         {move, logic=debugging_room, tags=[player]
-            output={@
+            output={
 You have decided to test BUGS!
             }
         }
     }
     {input, syntax=(discover)
         {move, logic=discover_room, tags=[player]
-            output={@
+            output={
 You have decided to test discovering objects.
 
             }
@@ -54,7 +54,7 @@ You have decided to test discovering objects.
     }
     {input, syntax=(fight)
         {move, logic=fight_room, tags=[player]
-            output={@
+            output={
 You have decided to test the fight room.
 
             }
@@ -62,7 +62,7 @@ You have decided to test the fight room.
     }
     {input, syntax=(healing)
         {move, logic=healing_room, tags=[player]
-            output={@
+            output={
 You have decided to test healing.
 
             }
@@ -70,7 +70,7 @@ You have decided to test healing.
     }
     {input, syntax=(injection)
         {move, logic=inject_room, tags=[player]
-            output={@
+            output={
 You have decided to test injection.
 
             }
@@ -78,7 +78,7 @@ You have decided to test injection.
     }
     {input, syntax=(follows)
         {move, logic=follows_room, tags=[player]
-            output={@
+            output={
 You have decided to test the NPC follows the player room.
 
             }
@@ -86,7 +86,7 @@ You have decided to test the NPC follows the player room.
     }
     {input, syntax=(lazer)
         {move, logic=lazer_room, tags=[player]
-            output={@
+            output={
 You have decided to test the lazer gun.
 
             }
@@ -94,7 +94,7 @@ You have decided to test the lazer gun.
     }
     {input, syntax=(logic)
         {move, logic=logic_room, tags=[player]
-            output={@
+            output={
 You have decided to test logic.
 
             }
@@ -102,7 +102,7 @@ You have decided to test logic.
     }
     {input, syntax=(messages)
         {move, logic=messages_room, tags=[player]
-            output={@
+            output={
 You have decided to test messages.
 
             }
@@ -110,7 +110,7 @@ You have decided to test messages.
     }
     {input, syntax=(path)
         {move, logic=path_room, tags=[player]
-            output={@
+            output={
 You have decided to test the NPC follows a path room.
 
             }
@@ -118,7 +118,7 @@ You have decided to test the NPC follows a path room.
     }
     {input, syntax=(putting)
         {move, logic=taking_room, tags=[player]
-            output={@
+            output={
 You have decided to test the putting room.
 
             }
@@ -126,7 +126,7 @@ You have decided to test the putting room.
     }
     {input, syntax=(tests)
         {move, logic=test_room, tags=[player]
-            output={@
+            output={
 You have decided to test the tests room.
 
             }
@@ -134,7 +134,7 @@ You have decided to test the tests room.
     }
     {input, syntax=(values)
         {move, logic=specval_room, tags=[player]
-            output={@
+            output={
 You have decided to test special message values.
 
             }
@@ -142,7 +142,7 @@ You have decided to test special message values.
     }
     {input, syntax=(html)
         {move, logic=html_room, tags=[player]
-            output={@
+            output={
 You have decided to view the html demo.
 
             }
@@ -150,7 +150,7 @@ You have decided to view the html demo.
     }
     {input, syntax=(markdown)
         {move, logic=md_room, tags=[player]
-            output={@
+            output={
 You have decided to view the markdown demo.
 
             }
@@ -158,7 +158,7 @@ You have decided to view the markdown demo.
     }
     {input, syntax=(comments)
         {move, logic=comments_room, tags=[player]
-            output={@
+            output={
 You have decided to view the comments test.
 
             }

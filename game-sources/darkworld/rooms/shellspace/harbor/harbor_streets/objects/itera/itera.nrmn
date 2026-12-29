@@ -5,7 +5,7 @@
 
     {story
         {message
-            output={@
+            output={
 {inject, logic=./convers/story_intro.inj }
 {inject, logic=./convers/story_harbor.inj }
             }
@@ -14,7 +14,7 @@
 
     {look
         {message
-            output={@
+            output={
 {inject, logic=./convers/look_intro.inj }
 {inject, logic=./convers/look_harbor.inj }
             }
@@ -24,7 +24,7 @@
 
     {x_girl
         {message
-            output={@
+            output={
 {inject, logic=./convers/x_intro.inj }
 {inject, logic=./convers/x_harbor.inj }
             }
@@ -32,7 +32,7 @@
 
         {set, logic=[self]((topic)), output=agree
             {logic
-                logic={@
+                logic={
                     ?[self]parent = 'harbor'
                 }
             }
@@ -41,7 +41,7 @@
 
     {agree
         {message
-            output={@
+            output={
 {inject, logic=./convers/x_agree.inj }
             }
         }
@@ -51,7 +51,7 @@
 
     {refuse
         {message
-            output={@
+            output={
 {inject, logic=./convers/x_refuse.inj }
             }
         }
@@ -71,7 +71,7 @@
         {act, logic=agree, tags=!_type|room }
         {set, logic=[player]((!_objective)), output=Find Clarenze }
         {logic
-            logic={@
+            logic={
                 ?[itera]((topic)) = 'agree'
             }
         }

@@ -1,6 +1,6 @@
 {room, key=coin_room, name=Coin Room
     {enter_message
-        output={@
+        output={
 You are in an empty room.
 
         }
@@ -8,7 +8,7 @@ You are in an empty room.
 
     {look
         {message
-            output={@
+            output={
 You look around.
 You are in a small room.
 

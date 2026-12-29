@@ -1,6 +1,6 @@
 {x_bar
     {message
-        output={@
+        output={
 
 The bar is made up of a thin wooden counter that has cylindrical brass legs
 and a brass shelf beneath it which is stocked with glassware.
@@ -11,7 +11,7 @@ and a brass shelf beneath it which is stocked with glassware.
 
 {x_on_bar
     {message
-        output={@
+        output={
 
 You look on the bar.
 There is a rubber bar mat and a shaker, juicer, and muddler.
@@ -22,7 +22,7 @@ There is a rubber bar mat and a shaker, juicer, and muddler.
 
 {x_under_bar
     {message
-        output={@
+        output={
 
 Under the bar is the shelf of glassware.
 You don't see anything else.
@@ -33,7 +33,7 @@ You don't see anything else.
 
 {x_behind_bar
     {message
-        output={@
+        output={
 
 You don't see anything behind the bar.
 

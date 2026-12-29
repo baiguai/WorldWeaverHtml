@@ -6,14 +6,14 @@
     {attrib, output=Your lazer gun needs to be recharged., tags=!_cantattack }
 
     {enter_message
-        output={@
+        output={
 You see a lazer gun.
         }
     }
 
     {look
         {message
-            output={@
+            output={
 You see a lazer gun.
             }
         }
@@ -23,7 +23,7 @@ You see a lazer gun.
 
     {x_gun
         {message
-            output={@
+            output={
 You examine the lazer gun.
 It is sleek and made completely of polished chrome.
             }
@@ -34,13 +34,13 @@ It is sleek and made completely of polished chrome.
 
     {ammo
         {message
-            output={@
+            output={
 You've used some ammo.
             }
         }
 
         {logic
-            logic={@
+            logic={
                 ?[self]((cur_ammo)) > '0'
             }
         }
@@ -49,7 +49,7 @@ You've used some ammo.
     }
     {fix_min_ammo
         {logic
-            logic={@
+            logic={
                 ?[self]((cur_ammo)) < '0'
             }
         }
@@ -64,7 +64,7 @@ You've used some ammo.
 
     {input, syntax=[tplt_syntax]((lazergun_take))
         {move, logic=[player], tags=[self]
-            output={@
+            output={
 You take the lazer gun.
             }
         }
@@ -73,13 +73,13 @@ You take the lazer gun.
 
     {input, syntax=[tplt_syntax]((lazergun_drop))
         {move, logic=[room], tags=[self]
-            output={@
+            output={
 You drop the lazer gun.
             }
         }
         {set, logic=[self]tags, output=-inventory }
         {logic, logic=?[self]parent = [player]
-            output={@
+            output={
 You aren't carrying that item.
             }
         }

@@ -1,7 +1,7 @@
 {room, key=harbor, name=Harbor
     {attrib, output=false, tags=tested }
     {attrib, tags=navigation
-        output={@
+        output={
 North: city streets
 West: harbor promenade
         }
@@ -13,7 +13,7 @@ West: harbor promenade
 
     {story
         {message
-            output={@
+            output={
 
 The harbor stretches out before you in the south.
 The massive golden sun is setting over the horizon.
@@ -24,7 +24,7 @@ The massive golden sun is setting over the horizon.
 
     {look
         {message
-            output={@
+            output={
 
 The smooth water of the harbor stretches out before you in the south.
 The massive golden sun is setting over the horizon.
@@ -38,7 +38,7 @@ The sidewalk extends to the north and west.
         }
 
         {logic, name=Harbor tested, tags=!_test
-            logic={@
+            logic={
                 ?[self]((tested)) = 'true'
             }
         }
@@ -54,13 +54,13 @@ The sidewalk extends to the north and west.
     {input, syntax=[tplt_syntax]((go_north))
         {set, logic=[itera]((moved)), output=true
             {logic
-                logic={@
+                logic={
                     ?[itera]parent = 'harbor'
                 }
             }
         }
         {move, logic=hrbr_streets, tags=[player]
-            output={@
+            output={
 
 You go north toward the city streets.
 
@@ -70,7 +70,7 @@ You go north toward the city streets.
 
     {input, syntax=[tplt_syntax]((go_west))
         {move, logic=hrbr_prom, tags=[player]
-            output={@
+            output={
 
 You walk west, along the harbor.
 
@@ -82,7 +82,7 @@ You walk west, along the harbor.
     
     
     {dev_note, tags=Testing, active=true
-        output={@
+        output={
 [x] : Room
 [x] : Look
 [x] : Story
